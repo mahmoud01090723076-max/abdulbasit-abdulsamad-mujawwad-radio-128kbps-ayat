@@ -763,3 +763,5 @@ rule: every file starts 1.000 s before its ayah's first speech frame; the rest o
 - read gate: 39 of 39 read whole at beam 5, name = content.
 - structural rate for this فقرة: 1 bad seam of 38 measured = 2.6%.
 - 1 rejected mid-ayah pause (before 9:15's "والله عليم حكيم").
+
+إعادة قطع على شبكة الإطارات — فقرتان 92 و93: كل ملف الآن مقصوص بمحاذاة 24 ملّي ثانية، والطلب -t = (الإطارات − 1)، فالمدة المكتوبة تساوي المدى المعلن تماماً. كان في كل ملف إطار زائد (حتى 0.042 ثانية) من -t الشاملة. الفحص: 119/119 في الفقرتين بفرق صفر.
