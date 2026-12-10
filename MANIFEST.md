@@ -3613,3 +3613,48 @@ Three files carry a phrase the ayah contains once, and in all three the repeat i
 
 مجموع الزوج قبل 103.728 ث وبعد 103.704 ث.
 آخر إطار في 011002 عند -67.6 دسيبل (صمت)، وأول كلام في 011003 بعد 1.584 ث من رأسه.
+
+## فقرة 96 — المجادلة 11 حتى الحشر 24 (ref 11149329, master 2281.960 s)
+
+Pushed 2026-12-10. Marker: `فقرة 96 — المجادلة 11 حتى الحشر 24`.
+
+### Files
+
+Count: 37 = 36 ayah files + 059000. Both editions carry the same names.
+Editions: 128 kbps is a stream copy on the 24 ms frame grid; 64 kbps is encoded from the 128 kbps files (mp3, 22050 Hz, mono, 64000 bps).
+Decoded sample count: 37 of 37 pairs equal, all within one 22050 frame (0.0261 s).
+
+### Coverage
+
+95.5 percent (652 of 683 canon words matched at token level by a monotone alignment, VAD off, local whisper small int8). Above the 70 percent tripwire.
+
+### Removed, with spans
+
+- استعاذة 0.690-5.650
+- بسملة 10.110-15.430 (mid-surah فقرة head, so no 000 file at the head)
+- صدق الله العظيم 2275.670-2281.060 (end of الحشر, not the end of الناس, so excluded)
+
+### Seams
+
+36 boundaries: 35 ayah boundaries plus the 059000 basmala insertion, which splits one boundary into two.
+Boundary rule: every file opens with 1.000 s of silence; the boundary is the next ayah first speech frame minus 1.000 s.
+Onsets were taken only from a silence-to-speech transition: a silence run of at least 1.2 s (minimum in this map 3.24 s) followed by the first frame above the master noise-floor threshold. No onset came from a single frame above threshold, and none came from an -ss window read: the whole master was decoded once and every seam was placed from that one array.
+Seam values, in file order, s:
+
+119.920, 182.500, 257.350, 314.300, 351.910, 386.840, 431.610, 481.530, 537.070, 567.440, 599.460, 784.810, 797.370, 826.730, 953.660, 997.280, 1042.040, 1102.440, 1176.670, 1299.850, 1382.480, 1495.490, 1588.250, 1687.160, 1740.180, 1774.770, 1844.400, 1876.580, 1939.230, 1975.220, 2020.500, 2053.410, 2088.830, 2144.610, 2181.120, 2232.970
+
+Strictly increasing. Minimum file 12.56 s, maximum 185.34 s.
+
+### Gates on the written files
+
+- Duration against boundary delta: 37 of 37 within 0.05 s (two frames).
+- Head silence measured on every written file at the master threshold: min 1.00, median 1.03, max 1.10 s. No file under 0.95, so no head needed re-cutting; heads longer than 1.000 are the safe direction and stay.
+- Profiles, asserted on the pushed blob at the commit sha in each repo: 128k mp3 48000 stereo 128000, 37 of 37; 64k mp3 22050 mono 64000, 37 of 37.
+- Content gate: all 37 files read whole on the 128k edition, single continuous read, no combined clips. Openings all match their ayah. Position test 31 ok, 5 flagged short and all 5 resolved as recogniser tail misses (the tail words are present in the global transcript inside the file: 058021, 059003, 059016, 059019, 059022), 1 not applicable (059000, the basmala file).
+- Repeat check: no file read at or near twice its canon word count (max ratio 1.53, from the recogniser hallucinating a channel ident at the end of long trailing silence). No loops.
+
+### Notes
+
+The map was solved twice independently: once by a monotone token alignment of the transcript to the canon text (652 of 683 tokens matched), once by an edge-word DP over the pause candidates. They agreed on 34 of 36 boundaries; the two disagreements were resolved in favour of the alignment, which put 059001|059002 at 826.73 (the edge DP had it a whole ayah early at 812.55) and 059011|059012 at 1687.16 (the edge DP had 1719.08).
+The count of clean silence-to-speech transitions in this master is 99, far more than the 37 files, because this reciter pauses inside ayat. Selection was therefore made by text alignment, not by proximity to a hint.
+No boundary in this فقرة came from a seek-based read. Alignment residuals ran -0.11 to +3.22 s with no trend from the start of the master to the end, so there is no timebase drift between the decode and the placement.
