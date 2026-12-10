@@ -3668,3 +3668,16 @@ No boundary in this فقرة came from a seek-based read. Alignment residuals ra
 - Tiling: 96,297 frames in both editions against a 97,452-frame source, dropped head 893 and tail 262 frames, 893 + 96,297 + 262 = 97,452 exactly. One start per file, each end the next start, asserted contiguous before the cut. Total decoded duration 2311.128 s.
 - 128 kbps edition: byte-exact frame splice. 64 kbps edition: transcode of the same spans at 22050 mono 64000, decoded duration matching the 128 kbps file within one MP3 frame on every file.
 - Read gate: carried on the 128 kbps edition. All 46 files read at beam 5: 24 clean, 22 flagged. Every flag was settled by reading the master at that ayah's own close: each file was shown to hold its own ayah's closing words and not the next ayah's opening. The 8:43 seam was re-cut on that evidence and re-read afterwards. Three "empty" flags (8:22, 8:41, 8:54) and two loop flags (8:42, 8:60) were the instrument on a quiet window, not defects.
+
+## تصحيح الوصلة 011002 / 011003 — الحد عند رأس 1.008 ث
+هذه الوصلة ليست قصيرة الصمت: الصمت بين الملفين 3.168 ث، فلا يُقسَم نصفين. انتقل الحد الفاصل من الإطار 24475 (587.376 ث) إلى الإطار 24499 (587.952 ث)، فيأخذ الملف التالي 1.008 ث من الصمت، ويبقى باقيه في ذيل الملف السابق.
+
+| الملف | الحد قبل (ث) | الحد بعد (ث) | المدة قبل (ث) | المدة بعد (ث) |
+| --- | --- | --- | --- | --- |
+| 011002.mp3 | 587.376 | 587.952 | 27.696 | 28.272 |
+| 011003.mp3 | 587.376 | 587.952 | 76.008 | 75.432 |
+
+مجموع الزوج 103.704 ث، لم يتغير.
+ذيل 011002: 1.95 ث صمت بعد آخر إطار مسموع. رأس 011003: 1.008 ث صمت (42 إطارًا) قبل أول إطار مسموع عند 588.960 ث، وهو في عائلة الوصلات السليمة في هذه الفقرة (1.008 إلى 1.032 ث).
+نسخة 128k إطارات منقولة حرفيًا من المصدر (ref 11149391) بلا إعادة ترميز، ونسخة 64k أعيد ترميزها من فكّ المصدر نفسه عند 22050 هرتز أحادي.
+هذا التصحيح ينسخ السطرين السابقين لهذه الوصلة في هذا الملف.
