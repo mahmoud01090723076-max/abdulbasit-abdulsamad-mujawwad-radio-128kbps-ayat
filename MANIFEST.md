@@ -933,8 +933,8 @@ Boundary rule: every file starts 1.000 s before its ayah's first speech frame; t
 
 Files: 54. 030036-030060 (30:36-60), 031000 (the basmala of Luqman), 031001-031028 (31:1-28).
 
-Frames: 99090 = 2378.160 s against a declared span of 2378.160 s (first shipped start 23.264,
-last shipped end 2401.416), delta 0.000. Tiling: 53 seams, every next start equals the previous
+Frames: 98742 = 2369.808 s against a declared span of 2369.808 s (first shipped start 23.264,
+last shipped end 2393.064), delta 0.000. Tiling: 53 seams, every next start equals the previous
 end exactly. Every shipped start and end is a frame boundary on the 1152-sample grid.
 
 Placement: 22 bracket (longest pause run between the left ayah's last word and the right ayah's
@@ -965,9 +965,14 @@ word beginning after it. 3 (30:43 at 354.960, 31:27 at 2307.048, 31:28 at 2364.5
 words from the window read; each sits inside a measured pause (envelope -60 dB) with speech
 resuming 1.000 s after the seam, and both own-file reads are correct.
 
-Tail: 31:28 runs to about 2393.5; صدق الله العظيم voiced 2393.94-2397.5; the file ends 2401.416
-with room tone after the formula. The formula is present although Luqman continues at 29 in
-فقرة 73: it closes the radio segment, not the surah, so nothing is missing and nothing was removed.
+Tail: 31:28's last voiced frame is 2393.064, and that is where 031028 ends. صدق الله العظيم is
+voiced 2393.94-2397.5 and is EXCLUDED from the file, together with the room tone to the end of the
+master at 2401.48; nothing was removed from the ayah itself. The formula closes the radio segment,
+not the surah, which is why Luqman continuing at 29 in فقرة 73 is correct.
+
+Re-cut on 10 December 2026 to remove that formula. Old end 2401.416, new end 2393.064 (8.352 s
+shorter); frame total 99090 -> 98742, declared span 2378.160 -> 2369.808. The first 53 files were
+byte-identical before and after the re-cut; only 031028 changed.
 
 Scope: Ar-Rum is 36-60 here only (1-35 is فقرة 71) and Luqman is 1-28 here only (29-34 is
 فقرة 73), so neither surah is complete.
