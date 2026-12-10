@@ -697,3 +697,69 @@ rule: every file starts 1.000 s before its ayah's first speech frame; the rest o
 - read gate: 40 of 40 read whole at beam 5, name = content.
 - structural rate for this فقرة: 9 bad seams of 39 measured = 23.1%.
 - 18 rejected mid-ayah pauses, listed below.
+
+## فقرة 32 — الأنفال 61-75 + التوبة 1-24 (ref 11149356, master 2283.936 s, used 22.283-2278.403)
+
+Files: 39 in each edition, flat `{surah:03d}{ayah:03d}.mp3` at the repo root.
+
+rule: every file starts 1.000 s before its ayah's first speech frame; the rest of the pause stays on the previous file's tail. One number per seam: each file's end equals the next file's start exactly.
+
+| file | ayah | start (s) | end (s) | dur (s) | pause at start boundary (s) |
+|---|---|---|---|---|---|
+| 008061.mp3 | 8:61 | 22.283 | 60.923 | 38.640 | 7.05 |
+| 008062.mp3 | 8:62 | 60.923 | 104.531 | 43.608 | 9.49 |
+| 008063.mp3 | 8:63 | 104.531 | 169.643 | 65.112 | 7.91 |
+| 008064.mp3 | 8:64 | 169.643 | 199.619 | 29.976 | 10.12 |
+| 008065.mp3 | 8:65 | 199.619 | 292.811 | 93.192 | 11.89 |
+| 008066.mp3 | 8:66 | 292.811 | 378.515 | 85.704 | 14.17 |
+| 008067.mp3 | 8:67 | 378.515 | 432.107 | 53.592 | 8.93 |
+| 008068.mp3 | 8:68 | 432.107 | 462.803 | 30.696 | 7.23 |
+| 008069.mp3 | 8:69 | 462.803 | 504.419 | 41.616 | 10.49 |
+| 008070.mp3 | 8:70 | 504.419 | 592.211 | 87.792 | 9.29 |
+| 008071.mp3 | 8:71 | 592.211 | 634.067 | 41.856 | 14.19 |
+| 008072.mp3 | 8:72 | 634.067 | 758.819 | 124.752 | 10.57 |
+| 008073.mp3 | 8:73 | 758.819 | 806.459 | 47.640 | 7.58 |
+| 008074.mp3 | 8:74 | 806.459 | 867.083 | 60.624 | 12.87 |
+| 008075.mp3 | 8:75 | 867.083 | 927.827 | 60.744 | 10.06 |
+| 009001.mp3 | 9:1 | 927.827 | 956.579 | 28.752 | 6.13 |
+| 009002.mp3 | 9:2 | 956.579 | 994.859 | 38.280 | 8.42 |
+| 009003.mp3 | 9:3 | 994.859 | 1082.579 | 87.720 | 11.03 |
+| 009004.mp3 | 9:4 | 1082.579 | 1143.899 | 61.320 | 8.29 |
+| 009005.mp3 | 9:5 | 1143.899 | 1214.531 | 70.632 | 9.54 |
+| 009006.mp3 | 9:6 | 1214.531 | 1270.187 | 55.656 | 4.98 |
+| 009007.mp3 | 9:7 | 1270.187 | 1334.123 | 63.936 | 13.13 |
+| 009008.mp3 | 9:8 | 1334.123 | 1387.451 | 53.328 | 10.99 |
+| 009009.mp3 | 9:9 | 1387.451 | 1431.083 | 43.632 | 0.02 |
+| 009010.mp3 | 9:10 | 1431.083 | 1469.723 | 38.640 | 8.78 |
+| 009011.mp3 | 9:11 | 1469.723 | 1522.019 | 52.296 | 10.91 |
+| 009012.mp3 | 9:12 | 1522.019 | 1577.867 | 55.848 | 13.00 |
+| 009013.mp3 | 9:13 | 1577.867 | 1642.571 | 64.704 | 4.60 |
+| 009014.mp3 | 9:14 | 1642.571 | 1679.771 | 37.200 | 12.72 |
+| 009015.mp3 | 9:15 | 1679.771 | 1719.155 | 39.384 | 9.93 |
+| 009016.mp3 | 9:16 | 1719.155 | 1776.707 | 57.552 | 6.22 |
+| 009017.mp3 | 9:17 | 1776.707 | 1834.763 | 58.056 | 4.66 |
+| 009018.mp3 | 9:18 | 1834.763 | 1914.971 | 80.208 | 11.55 |
+| 009019.mp3 | 9:19 | 1914.971 | 1996.379 | 81.408 | 10.04 |
+| 009020.mp3 | 9:20 | 1996.379 | 2057.243 | 60.864 | 13.36 |
+| 009021.mp3 | 9:21 | 2057.243 | 2084.819 | 27.576 | 12.42 |
+| 009022.mp3 | 9:22 | 2084.819 | 2109.707 | 24.888 | 2.49 |
+| 009023.mp3 | 9:23 | 2109.707 | 2173.715 | 64.008 | 2.92 |
+| 009024.mp3 | 9:24 | 2173.715 | 2278.403 | 104.688 | 9.11 |
+
+### Excluded spans
+- prelude (استعاذة / بسملة where present) up to 19.80 s — not recitation files.
+- صدق الله العظيم from 2278.44 s to the end of the master — dropped from every file of this فقرة.
+- no 000 file for سورة التوبة: 009001 opens directly on براءة, read-confirmed, and carries no basmala.
+
+### Pinned read-corrected seams
+| ayah | old start (s) | new start (s) | reason |
+|---|---|---|---|
+| 9:16 | 1707.023 | 1719.150 | read: 1707.02 was the pause INSIDE 9:15 before "والله عليم حكيم"; 9:16 first speech 1720.15 |
+
+### Gates measured on the written files
+- declared sum 2256.1200 s equals the master span 2256.1200 s, difference 0.000000.
+- duration versus declared: every one of the 39 rows in each edition matches its declared span exactly and carries exactly the expected MP3 frame count.
+- frame counts equal between the 128 kbps and 64 kbps editions on all 39 files.
+- read gate: 39 of 39 read whole at beam 5, name = content.
+- structural rate for this فقرة: 1 bad seam of 38 measured = 2.6%.
+- 1 rejected mid-ayah pause (before 9:15's "والله عليم حكيم").
